@@ -61,6 +61,10 @@ cargo check --workspace
 npm run tauri build
 ```
 
+## Licencja
+
+RCraft jest udostępniany na warunkach [Apache License 2.0](LICENSE).
+
 ## Pobieranie
 
 Gotowe kompilacje RCraft będą publikowane w sekcji [Releases](../../releases).
