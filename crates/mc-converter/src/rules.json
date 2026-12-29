@@ -1,0 +1,2105 @@
+{
+  "directoryRenames": [
+    {
+      "fromFormat": 4,
+      "oldPrefix": "assets/minecraft/textures/blocks/",
+      "newPrefix": "assets/minecraft/textures/block/",
+      "note": "Zmiana folderu blokow w 1.13 (Flattening)"
+    },
+    {
+      "fromFormat": 4,
+      "oldPrefix": "assets/minecraft/textures/items/",
+      "newPrefix": "assets/minecraft/textures/item/",
+      "note": "Zmiana folderu przedmiotow w 1.13 (Flattening)"
+    }
+  ],
+  "fileRenames": [
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_white.png",
+      "new": "assets/minecraft/textures/block/white_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_white.png",
+      "new": "assets/minecraft/textures/block/white_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_white.png",
+      "new": "assets/minecraft/textures/block/white_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_white.png",
+      "new": "assets/minecraft/textures/block/white_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_white.png",
+      "new": "assets/minecraft/textures/block/white_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_white.png",
+      "new": "assets/minecraft/textures/block/white_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_white.png",
+      "new": "assets/minecraft/textures/block/white_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_white.png",
+      "new": "assets/minecraft/textures/item/white_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_orange.png",
+      "new": "assets/minecraft/textures/block/orange_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_orange.png",
+      "new": "assets/minecraft/textures/block/orange_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_orange.png",
+      "new": "assets/minecraft/textures/block/orange_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_orange.png",
+      "new": "assets/minecraft/textures/block/orange_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_orange.png",
+      "new": "assets/minecraft/textures/block/orange_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_orange.png",
+      "new": "assets/minecraft/textures/block/orange_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_orange.png",
+      "new": "assets/minecraft/textures/block/orange_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_orange.png",
+      "new": "assets/minecraft/textures/item/orange_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_magenta.png",
+      "new": "assets/minecraft/textures/block/magenta_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_magenta.png",
+      "new": "assets/minecraft/textures/item/magenta_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_light_blue.png",
+      "new": "assets/minecraft/textures/block/light_blue_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_light_blue.png",
+      "new": "assets/minecraft/textures/item/light_blue_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_yellow.png",
+      "new": "assets/minecraft/textures/block/yellow_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_yellow.png",
+      "new": "assets/minecraft/textures/item/yellow_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_lime.png",
+      "new": "assets/minecraft/textures/block/lime_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_lime.png",
+      "new": "assets/minecraft/textures/block/lime_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_lime.png",
+      "new": "assets/minecraft/textures/block/lime_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_lime.png",
+      "new": "assets/minecraft/textures/block/lime_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_lime.png",
+      "new": "assets/minecraft/textures/block/lime_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_lime.png",
+      "new": "assets/minecraft/textures/block/lime_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_lime.png",
+      "new": "assets/minecraft/textures/block/lime_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_lime.png",
+      "new": "assets/minecraft/textures/item/lime_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_pink.png",
+      "new": "assets/minecraft/textures/block/pink_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_pink.png",
+      "new": "assets/minecraft/textures/block/pink_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_pink.png",
+      "new": "assets/minecraft/textures/block/pink_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_pink.png",
+      "new": "assets/minecraft/textures/block/pink_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pink.png",
+      "new": "assets/minecraft/textures/block/pink_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_pink.png",
+      "new": "assets/minecraft/textures/block/pink_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_pink.png",
+      "new": "assets/minecraft/textures/block/pink_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_pink.png",
+      "new": "assets/minecraft/textures/item/pink_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_gray.png",
+      "new": "assets/minecraft/textures/block/gray_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_gray.png",
+      "new": "assets/minecraft/textures/block/gray_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_gray.png",
+      "new": "assets/minecraft/textures/block/gray_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_gray.png",
+      "new": "assets/minecraft/textures/block/gray_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_gray.png",
+      "new": "assets/minecraft/textures/block/gray_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_gray.png",
+      "new": "assets/minecraft/textures/block/gray_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_gray.png",
+      "new": "assets/minecraft/textures/block/gray_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_gray.png",
+      "new": "assets/minecraft/textures/item/gray_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_silver.png",
+      "new": "assets/minecraft/textures/block/light_gray_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_silver.png",
+      "new": "assets/minecraft/textures/item/light_gray_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_cyan.png",
+      "new": "assets/minecraft/textures/block/cyan_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_cyan.png",
+      "new": "assets/minecraft/textures/item/cyan_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_purple.png",
+      "new": "assets/minecraft/textures/block/purple_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_purple.png",
+      "new": "assets/minecraft/textures/block/purple_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_purple.png",
+      "new": "assets/minecraft/textures/block/purple_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_purple.png",
+      "new": "assets/minecraft/textures/block/purple_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_purple.png",
+      "new": "assets/minecraft/textures/block/purple_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_purple.png",
+      "new": "assets/minecraft/textures/block/purple_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_purple.png",
+      "new": "assets/minecraft/textures/block/purple_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_purple.png",
+      "new": "assets/minecraft/textures/item/purple_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_blue.png",
+      "new": "assets/minecraft/textures/block/blue_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_blue.png",
+      "new": "assets/minecraft/textures/block/blue_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_blue.png",
+      "new": "assets/minecraft/textures/block/blue_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_blue.png",
+      "new": "assets/minecraft/textures/block/blue_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_blue.png",
+      "new": "assets/minecraft/textures/block/blue_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_blue.png",
+      "new": "assets/minecraft/textures/block/blue_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_blue.png",
+      "new": "assets/minecraft/textures/block/blue_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_blue.png",
+      "new": "assets/minecraft/textures/item/blue_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_brown.png",
+      "new": "assets/minecraft/textures/block/brown_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_brown.png",
+      "new": "assets/minecraft/textures/block/brown_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_brown.png",
+      "new": "assets/minecraft/textures/block/brown_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_brown.png",
+      "new": "assets/minecraft/textures/block/brown_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_brown.png",
+      "new": "assets/minecraft/textures/block/brown_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_brown.png",
+      "new": "assets/minecraft/textures/block/brown_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_brown.png",
+      "new": "assets/minecraft/textures/block/brown_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_brown.png",
+      "new": "assets/minecraft/textures/item/brown_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_green.png",
+      "new": "assets/minecraft/textures/block/green_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_green.png",
+      "new": "assets/minecraft/textures/block/green_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_green.png",
+      "new": "assets/minecraft/textures/block/green_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_green.png",
+      "new": "assets/minecraft/textures/block/green_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_green.png",
+      "new": "assets/minecraft/textures/block/green_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_green.png",
+      "new": "assets/minecraft/textures/block/green_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_green.png",
+      "new": "assets/minecraft/textures/block/green_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_green.png",
+      "new": "assets/minecraft/textures/item/green_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_red.png",
+      "new": "assets/minecraft/textures/block/red_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_red.png",
+      "new": "assets/minecraft/textures/block/red_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_red.png",
+      "new": "assets/minecraft/textures/block/red_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_red.png",
+      "new": "assets/minecraft/textures/block/red_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_red.png",
+      "new": "assets/minecraft/textures/block/red_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_red.png",
+      "new": "assets/minecraft/textures/block/red_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_red.png",
+      "new": "assets/minecraft/textures/block/red_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_red.png",
+      "new": "assets/minecraft/textures/item/red_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/wool_colored_black.png",
+      "new": "assets/minecraft/textures/block/black_wool.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay_stained_black.png",
+      "new": "assets/minecraft/textures/block/black_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_black.png",
+      "new": "assets/minecraft/textures/block/black_concrete.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/concrete_powder_black.png",
+      "new": "assets/minecraft/textures/block/black_concrete_powder.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_black.png",
+      "new": "assets/minecraft/textures/block/black_stained_glass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glass_pane_top_black.png",
+      "new": "assets/minecraft/textures/block/black_stained_glass_pane_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/glazed_terracotta_black.png",
+      "new": "assets/minecraft/textures/block/black_glazed_terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bed_black.png",
+      "new": "assets/minecraft/textures/item/black_bed.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_black.png",
+      "new": "assets/minecraft/textures/item/ink_sac.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_red.png",
+      "new": "assets/minecraft/textures/item/red_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_green.png",
+      "new": "assets/minecraft/textures/item/green_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_brown.png",
+      "new": "assets/minecraft/textures/item/cocoa_beans.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_blue.png",
+      "new": "assets/minecraft/textures/item/lapis_lazuli.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_purple.png",
+      "new": "assets/minecraft/textures/item/purple_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_cyan.png",
+      "new": "assets/minecraft/textures/item/cyan_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_silver.png",
+      "new": "assets/minecraft/textures/item/light_gray_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_gray.png",
+      "new": "assets/minecraft/textures/item/gray_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_pink.png",
+      "new": "assets/minecraft/textures/item/pink_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_lime.png",
+      "new": "assets/minecraft/textures/item/lime_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_yellow.png",
+      "new": "assets/minecraft/textures/item/yellow_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_light_blue.png",
+      "new": "assets/minecraft/textures/item/light_blue_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_magenta.png",
+      "new": "assets/minecraft/textures/item/magenta_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_orange.png",
+      "new": "assets/minecraft/textures/item/orange_dye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/dye_powder_white.png",
+      "new": "assets/minecraft/textures/item/bone_meal.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/planks_oak.png",
+      "new": "assets/minecraft/textures/block/oak_planks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_oak.png",
+      "new": "assets/minecraft/textures/block/oak_log.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_oak_top.png",
+      "new": "assets/minecraft/textures/block/oak_log_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/leaves_oak.png",
+      "new": "assets/minecraft/textures/block/oak_leaves.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sapling_oak.png",
+      "new": "assets/minecraft/textures/block/oak_sapling.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/planks_spruce.png",
+      "new": "assets/minecraft/textures/block/spruce_planks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_spruce.png",
+      "new": "assets/minecraft/textures/block/spruce_log.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_spruce_top.png",
+      "new": "assets/minecraft/textures/block/spruce_log_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/leaves_spruce.png",
+      "new": "assets/minecraft/textures/block/spruce_leaves.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sapling_spruce.png",
+      "new": "assets/minecraft/textures/block/spruce_sapling.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/planks_birch.png",
+      "new": "assets/minecraft/textures/block/birch_planks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_birch.png",
+      "new": "assets/minecraft/textures/block/birch_log.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_birch_top.png",
+      "new": "assets/minecraft/textures/block/birch_log_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/leaves_birch.png",
+      "new": "assets/minecraft/textures/block/birch_leaves.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sapling_birch.png",
+      "new": "assets/minecraft/textures/block/birch_sapling.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/planks_jungle.png",
+      "new": "assets/minecraft/textures/block/jungle_planks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_jungle.png",
+      "new": "assets/minecraft/textures/block/jungle_log.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_jungle_top.png",
+      "new": "assets/minecraft/textures/block/jungle_log_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/leaves_jungle.png",
+      "new": "assets/minecraft/textures/block/jungle_leaves.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sapling_jungle.png",
+      "new": "assets/minecraft/textures/block/jungle_sapling.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/planks_acacia.png",
+      "new": "assets/minecraft/textures/block/acacia_planks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_acacia.png",
+      "new": "assets/minecraft/textures/block/acacia_log.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_acacia_top.png",
+      "new": "assets/minecraft/textures/block/acacia_log_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/leaves_acacia.png",
+      "new": "assets/minecraft/textures/block/acacia_leaves.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sapling_acacia.png",
+      "new": "assets/minecraft/textures/block/acacia_sapling.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/planks_big_oak.png",
+      "new": "assets/minecraft/textures/block/dark_oak_planks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_big_oak.png",
+      "new": "assets/minecraft/textures/block/dark_oak_log.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/log_big_oak_top.png",
+      "new": "assets/minecraft/textures/block/dark_oak_log_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/leaves_big_oak.png",
+      "new": "assets/minecraft/textures/block/dark_oak_leaves.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sapling_big_oak.png",
+      "new": "assets/minecraft/textures/block/dark_oak_sapling.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_spruce_lower.png",
+      "new": "assets/minecraft/textures/block/spruce_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_spruce_upper.png",
+      "new": "assets/minecraft/textures/block/spruce_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_spruce.png",
+      "new": "assets/minecraft/textures/item/spruce_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_birch_lower.png",
+      "new": "assets/minecraft/textures/block/birch_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_birch_upper.png",
+      "new": "assets/minecraft/textures/block/birch_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_birch.png",
+      "new": "assets/minecraft/textures/item/birch_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_jungle_lower.png",
+      "new": "assets/minecraft/textures/block/jungle_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_jungle_upper.png",
+      "new": "assets/minecraft/textures/block/jungle_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_jungle.png",
+      "new": "assets/minecraft/textures/item/jungle_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_acacia_lower.png",
+      "new": "assets/minecraft/textures/block/acacia_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_acacia_upper.png",
+      "new": "assets/minecraft/textures/block/acacia_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_acacia.png",
+      "new": "assets/minecraft/textures/item/acacia_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_dark_oak_lower.png",
+      "new": "assets/minecraft/textures/block/dark_oak_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_dark_oak_upper.png",
+      "new": "assets/minecraft/textures/block/dark_oak_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_dark_oak.png",
+      "new": "assets/minecraft/textures/item/dark_oak_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_wood_lower.png",
+      "new": "assets/minecraft/textures/block/oak_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_wood_upper.png",
+      "new": "assets/minecraft/textures/block/oak_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_iron_lower.png",
+      "new": "assets/minecraft/textures/block/iron_door_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/door_iron_upper.png",
+      "new": "assets/minecraft/textures/block/iron_door_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_wood.png",
+      "new": "assets/minecraft/textures/item/oak_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/door_iron.png",
+      "new": "assets/minecraft/textures/item/iron_door.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/reeds.png",
+      "new": "assets/minecraft/textures/block/sugar_cane.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/hardened_clay.png",
+      "new": "assets/minecraft/textures/block/terracotta.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/web.png",
+      "new": "assets/minecraft/textures/block/cobweb.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/noteblock.png",
+      "new": "assets/minecraft/textures/block/note_block.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/brick.png",
+      "new": "assets/minecraft/textures/block/bricks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/slime.png",
+      "new": "assets/minecraft/textures/block/slime_block.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/ice_packed.png",
+      "new": "assets/minecraft/textures/block/packed_ice.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sponge_wet.png",
+      "new": "assets/minecraft/textures/block/wet_sponge.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/waterlily.png",
+      "new": "assets/minecraft/textures/block/lily_pad.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/cobblestone_mossy.png",
+      "new": "assets/minecraft/textures/block/mossy_cobblestone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/nether_brick.png",
+      "new": "assets/minecraft/textures/block/nether_bricks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/portal.png",
+      "new": "assets/minecraft/textures/block/nether_portal.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/fire_layer_0.png",
+      "new": "assets/minecraft/textures/block/fire_0.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/fire_layer_1.png",
+      "new": "assets/minecraft/textures/block/fire_1.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_granite.png",
+      "new": "assets/minecraft/textures/block/granite.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_granite_smooth.png",
+      "new": "assets/minecraft/textures/block/polished_granite.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_diorite.png",
+      "new": "assets/minecraft/textures/block/diorite.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_diorite_smooth.png",
+      "new": "assets/minecraft/textures/block/polished_diorite.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_andesite.png",
+      "new": "assets/minecraft/textures/block/andesite.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_andesite_smooth.png",
+      "new": "assets/minecraft/textures/block/polished_andesite.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_slab_top.png",
+      "new": "assets/minecraft/textures/block/smooth_stone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stone_slab_side.png",
+      "new": "assets/minecraft/textures/block/smooth_stone_slab_side.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stonebrick.png",
+      "new": "assets/minecraft/textures/block/stone_bricks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stonebrick_mossy.png",
+      "new": "assets/minecraft/textures/block/mossy_stone_bricks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stonebrick_cracked.png",
+      "new": "assets/minecraft/textures/block/cracked_stone_bricks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/stonebrick_carved.png",
+      "new": "assets/minecraft/textures/block/chiseled_stone_bricks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/quartz_block_chiseled.png",
+      "new": "assets/minecraft/textures/block/chiseled_quartz_block.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/quartz_block_chiseled_top.png",
+      "new": "assets/minecraft/textures/block/chiseled_quartz_block_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/quartz_block_lines.png",
+      "new": "assets/minecraft/textures/block/quartz_pillar.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/quartz_block_lines_top.png",
+      "new": "assets/minecraft/textures/block/quartz_pillar_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sandstone_carved.png",
+      "new": "assets/minecraft/textures/block/chiseled_sandstone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/sandstone_smooth.png",
+      "new": "assets/minecraft/textures/block/cut_sandstone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/red_sandstone_carved.png",
+      "new": "assets/minecraft/textures/block/chiseled_red_sandstone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/red_sandstone_smooth.png",
+      "new": "assets/minecraft/textures/block/cut_red_sandstone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/prismarine_rough.png",
+      "new": "assets/minecraft/textures/block/prismarine.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/prismarine_dark.png",
+      "new": "assets/minecraft/textures/block/dark_prismarine.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/grass_side.png",
+      "new": "assets/minecraft/textures/block/grass_block_side.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/grass_top.png",
+      "new": "assets/minecraft/textures/block/grass_block_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/grass_side_overlay.png",
+      "new": "assets/minecraft/textures/block/grass_block_side_overlay.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/grass_side_snowed.png",
+      "new": "assets/minecraft/textures/block/grass_block_snow.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/dirt_podzol_side.png",
+      "new": "assets/minecraft/textures/block/podzol_side.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/dirt_podzol_top.png",
+      "new": "assets/minecraft/textures/block/podzol_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/farmland_dry.png",
+      "new": "assets/minecraft/textures/block/farmland.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/farmland_wet.png",
+      "new": "assets/minecraft/textures/block/farmland_moist.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/tallgrass.png",
+      "new": "assets/minecraft/textures/block/grass.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_dandelion.png",
+      "new": "assets/minecraft/textures/block/dandelion.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_rose.png",
+      "new": "assets/minecraft/textures/block/poppy.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_blue_orchid.png",
+      "new": "assets/minecraft/textures/block/blue_orchid.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_allium.png",
+      "new": "assets/minecraft/textures/block/allium.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_houstonia.png",
+      "new": "assets/minecraft/textures/block/azure_bluet.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_tulip_red.png",
+      "new": "assets/minecraft/textures/block/red_tulip.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_tulip_orange.png",
+      "new": "assets/minecraft/textures/block/orange_tulip.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_tulip_white.png",
+      "new": "assets/minecraft/textures/block/white_tulip.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_tulip_pink.png",
+      "new": "assets/minecraft/textures/block/pink_tulip.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/flower_oxeye_daisy.png",
+      "new": "assets/minecraft/textures/block/oxeye_daisy.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_grass_bottom.png",
+      "new": "assets/minecraft/textures/block/tall_grass_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_grass_top.png",
+      "new": "assets/minecraft/textures/block/tall_grass_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_fern_bottom.png",
+      "new": "assets/minecraft/textures/block/large_fern_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_fern_top.png",
+      "new": "assets/minecraft/textures/block/large_fern_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_rose_bottom.png",
+      "new": "assets/minecraft/textures/block/rose_bush_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_rose_top.png",
+      "new": "assets/minecraft/textures/block/rose_bush_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_paeonia_bottom.png",
+      "new": "assets/minecraft/textures/block/peony_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_paeonia_top.png",
+      "new": "assets/minecraft/textures/block/peony_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_syringa_bottom.png",
+      "new": "assets/minecraft/textures/block/lilac_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_syringa_top.png",
+      "new": "assets/minecraft/textures/block/lilac_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_sunflower_bottom.png",
+      "new": "assets/minecraft/textures/block/sunflower_bottom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_sunflower_top.png",
+      "new": "assets/minecraft/textures/block/sunflower_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_sunflower_front.png",
+      "new": "assets/minecraft/textures/block/sunflower_front.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/double_plant_sunflower_back.png",
+      "new": "assets/minecraft/textures/block/sunflower_back.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/mushroom_brown.png",
+      "new": "assets/minecraft/textures/block/brown_mushroom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/mushroom_red.png",
+      "new": "assets/minecraft/textures/block/red_mushroom.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/mushroom_block_skin_brown.png",
+      "new": "assets/minecraft/textures/block/brown_mushroom_block.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/mushroom_block_skin_red.png",
+      "new": "assets/minecraft/textures/block/red_mushroom_block.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/mushroom_block_skin_stem.png",
+      "new": "assets/minecraft/textures/block/mushroom_stem.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/pumpkin_face_off.png",
+      "new": "assets/minecraft/textures/block/carved_pumpkin.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/pumpkin_face_on.png",
+      "new": "assets/minecraft/textures/block/jack_o_lantern.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/torch_on.png",
+      "new": "assets/minecraft/textures/block/torch.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/redstone_torch_on.png",
+      "new": "assets/minecraft/textures/block/redstone_torch.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/redstone_lamp_off.png",
+      "new": "assets/minecraft/textures/block/redstone_lamp.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/repeater_off.png",
+      "new": "assets/minecraft/textures/block/repeater.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/comparator_off.png",
+      "new": "assets/minecraft/textures/block/comparator.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/furnace_front_off.png",
+      "new": "assets/minecraft/textures/block/furnace_front.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/piston_top_normal.png",
+      "new": "assets/minecraft/textures/block/piston_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_normal.png",
+      "new": "assets/minecraft/textures/block/rail.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_normal_turned.png",
+      "new": "assets/minecraft/textures/block/rail_corner.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_golden.png",
+      "new": "assets/minecraft/textures/block/powered_rail.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_golden_powered.png",
+      "new": "assets/minecraft/textures/block/powered_rail_on.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_detector.png",
+      "new": "assets/minecraft/textures/block/detector_rail.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_detector_powered.png",
+      "new": "assets/minecraft/textures/block/detector_rail_on.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_activator.png",
+      "new": "assets/minecraft/textures/block/activator_rail.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/rail_activator_powered.png",
+      "new": "assets/minecraft/textures/block/activator_rail_on.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/endframe_top.png",
+      "new": "assets/minecraft/textures/block/end_portal_frame_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/endframe_side.png",
+      "new": "assets/minecraft/textures/block/end_portal_frame_side.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/endframe_eye.png",
+      "new": "assets/minecraft/textures/block/end_portal_frame_eye.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/anvil_base.png",
+      "new": "assets/minecraft/textures/block/anvil.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/anvil_top_damaged_0.png",
+      "new": "assets/minecraft/textures/block/anvil_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/anvil_top_damaged_1.png",
+      "new": "assets/minecraft/textures/block/chipped_anvil_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/blocks/anvil_top_damaged_2.png",
+      "new": "assets/minecraft/textures/block/damaged_anvil_top.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/wood_sword.png",
+      "new": "assets/minecraft/textures/item/wooden_sword.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_sword.png",
+      "new": "assets/minecraft/textures/item/golden_sword.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/wood_pickaxe.png",
+      "new": "assets/minecraft/textures/item/wooden_pickaxe.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_pickaxe.png",
+      "new": "assets/minecraft/textures/item/golden_pickaxe.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/wood_axe.png",
+      "new": "assets/minecraft/textures/item/wooden_axe.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_axe.png",
+      "new": "assets/minecraft/textures/item/golden_axe.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/wood_shovel.png",
+      "new": "assets/minecraft/textures/item/wooden_shovel.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_shovel.png",
+      "new": "assets/minecraft/textures/item/golden_shovel.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/wood_hoe.png",
+      "new": "assets/minecraft/textures/item/wooden_hoe.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_hoe.png",
+      "new": "assets/minecraft/textures/item/golden_hoe.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_helmet.png",
+      "new": "assets/minecraft/textures/item/golden_helmet.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_chestplate.png",
+      "new": "assets/minecraft/textures/item/golden_chestplate.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_leggings.png",
+      "new": "assets/minecraft/textures/item/golden_leggings.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/gold_boots.png",
+      "new": "assets/minecraft/textures/item/golden_boots.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/apple_golden.png",
+      "new": "assets/minecraft/textures/item/golden_apple.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/carrot_golden.png",
+      "new": "assets/minecraft/textures/item/golden_carrot.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bow_standby.png",
+      "new": "assets/minecraft/textures/item/bow.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fishing_rod_uncast.png",
+      "new": "assets/minecraft/textures/item/fishing_rod.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/totem.png",
+      "new": "assets/minecraft/textures/item/totem_of_undying.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/beef_raw.png",
+      "new": "assets/minecraft/textures/item/beef.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/beef_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_beef.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/porkchop_raw.png",
+      "new": "assets/minecraft/textures/item/porkchop.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/porkchop_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_porkchop.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/chicken_raw.png",
+      "new": "assets/minecraft/textures/item/chicken.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/chicken_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_chicken.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/mutton_raw.png",
+      "new": "assets/minecraft/textures/item/mutton.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/mutton_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_mutton.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/rabbit_raw.png",
+      "new": "assets/minecraft/textures/item/rabbit.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/rabbit_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_rabbit.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fish_cod_raw.png",
+      "new": "assets/minecraft/textures/item/cod.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fish_cod_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_cod.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fish_salmon_raw.png",
+      "new": "assets/minecraft/textures/item/salmon.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fish_salmon_cooked.png",
+      "new": "assets/minecraft/textures/item/cooked_salmon.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fish_clownfish_raw.png",
+      "new": "assets/minecraft/textures/item/tropical_fish.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fish_pufferfish_raw.png",
+      "new": "assets/minecraft/textures/item/pufferfish.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/potato_baked.png",
+      "new": "assets/minecraft/textures/item/baked_potato.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/potato_poisonous.png",
+      "new": "assets/minecraft/textures/item/poisonous_potato.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/melon.png",
+      "new": "assets/minecraft/textures/item/melon_slice.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/melon_speckled.png",
+      "new": "assets/minecraft/textures/item/glistering_melon_slice.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bucket_empty.png",
+      "new": "assets/minecraft/textures/item/bucket.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bucket_water.png",
+      "new": "assets/minecraft/textures/item/water_bucket.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bucket_lava.png",
+      "new": "assets/minecraft/textures/item/lava_bucket.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/bucket_milk.png",
+      "new": "assets/minecraft/textures/item/milk_bucket.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/potion_bottle_empty.png",
+      "new": "assets/minecraft/textures/item/glass_bottle.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/potion_bottle_drinkable.png",
+      "new": "assets/minecraft/textures/item/potion.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/potion_bottle_splash.png",
+      "new": "assets/minecraft/textures/item/splash_potion.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/potion_bottle_lingering.png",
+      "new": "assets/minecraft/textures/item/lingering_potion.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/reeds.png",
+      "new": "assets/minecraft/textures/item/sugar_cane.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/netherbrick.png",
+      "new": "assets/minecraft/textures/item/nether_brick.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/slimeball.png",
+      "new": "assets/minecraft/textures/item/slime_ball.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/redstone_dust.png",
+      "new": "assets/minecraft/textures/item/redstone.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/seeds_wheat.png",
+      "new": "assets/minecraft/textures/item/wheat_seeds.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/seeds_pumpkin.png",
+      "new": "assets/minecraft/textures/item/pumpkin_seeds.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/seeds_melon.png",
+      "new": "assets/minecraft/textures/item/melon_seeds.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fireworks.png",
+      "new": "assets/minecraft/textures/item/firework_rocket.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fireworks_charge.png",
+      "new": "assets/minecraft/textures/item/firework_star.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/fireball.png",
+      "new": "assets/minecraft/textures/item/fire_charge.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/book_normal.png",
+      "new": "assets/minecraft/textures/item/book.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/book_enchanted.png",
+      "new": "assets/minecraft/textures/item/enchanted_book.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/book_writable.png",
+      "new": "assets/minecraft/textures/item/writable_book.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/book_written.png",
+      "new": "assets/minecraft/textures/item/written_book.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/map_empty.png",
+      "new": "assets/minecraft/textures/item/map.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/map_filled.png",
+      "new": "assets/minecraft/textures/item/filled_map.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/minecart_normal.png",
+      "new": "assets/minecraft/textures/item/minecart.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/minecart_chest.png",
+      "new": "assets/minecraft/textures/item/chest_minecart.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/minecart_furnace.png",
+      "new": "assets/minecraft/textures/item/furnace_minecart.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/minecart_hopper.png",
+      "new": "assets/minecraft/textures/item/hopper_minecart.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/minecart_tnt.png",
+      "new": "assets/minecraft/textures/item/tnt_minecart.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/minecart_command_block.png",
+      "new": "assets/minecraft/textures/item/command_block_minecart.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_13.png",
+      "new": "assets/minecraft/textures/item/music_disc_13.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_cat.png",
+      "new": "assets/minecraft/textures/item/music_disc_cat.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_blocks.png",
+      "new": "assets/minecraft/textures/item/music_disc_blocks.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_chirp.png",
+      "new": "assets/minecraft/textures/item/music_disc_chirp.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_far.png",
+      "new": "assets/minecraft/textures/item/music_disc_far.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_mall.png",
+      "new": "assets/minecraft/textures/item/music_disc_mall.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_mellohi.png",
+      "new": "assets/minecraft/textures/item/music_disc_mellohi.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_stal.png",
+      "new": "assets/minecraft/textures/item/music_disc_stal.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_strad.png",
+      "new": "assets/minecraft/textures/item/music_disc_strad.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_ward.png",
+      "new": "assets/minecraft/textures/item/music_disc_ward.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_11.png",
+      "new": "assets/minecraft/textures/item/music_disc_11.png"
+    },
+    {
+      "fromFormat": 4,
+      "old": "assets/minecraft/textures/items/record_wait.png",
+      "new": "assets/minecraft/textures/item/music_disc_wait.png"
+    },
+    {
+      "fromFormat": 22,
+      "old": "assets/minecraft/textures/block/grass.png",
+      "new": "assets/minecraft/textures/block/short_grass.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/leather_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/leather.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/leather_layer_2.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/chainmail_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/chainmail.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/chainmail_layer_2.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/chainmail.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/iron_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/iron.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/iron_layer_2.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/iron.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/gold_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/gold.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/gold_layer_2.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/gold.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/diamond_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/diamond.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/diamond_layer_2.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/diamond.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/netherite_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/netherite.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/netherite_layer_2.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/netherite.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/leather_layer_1_overlay.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/leather_overlay.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/leather_layer_2_overlay.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid_leggings/leather_overlay.png"
+    },
+    {
+      "fromFormat": 42,
+      "old": "assets/minecraft/textures/models/armor/turtle_layer_1.png",
+      "new": "assets/minecraft/textures/entity/equipment/humanoid/turtle_scute.png"
+    }
+  ],
+  "hudIconSplits": [
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/crosshair.png",
+      "x": 0,
+      "y": 0,
+      "w": 15,
+      "h": 15
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/heart/container.png",
+      "x": 16,
+      "y": 0,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/heart/full.png",
+      "x": 52,
+      "y": 0,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/heart/half.png",
+      "x": 61,
+      "y": 0,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/armor_empty.png",
+      "x": 16,
+      "y": 9,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/armor_half.png",
+      "x": 25,
+      "y": 9,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/armor_full.png",
+      "x": 34,
+      "y": 9,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/food_empty.png",
+      "x": 16,
+      "y": 27,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/food_full.png",
+      "x": 52,
+      "y": 27,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/food_half.png",
+      "x": 61,
+      "y": 27,
+      "w": 9,
+      "h": 9
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png",
+      "x": 0,
+      "y": 64,
+      "w": 182,
+      "h": 5
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/experience_bar_progress.png",
+      "x": 0,
+      "y": 69,
+      "w": 182,
+      "h": 5
+    }
+  ],
+  "widgetSplits": [
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/hotbar.png",
+      "x": 0,
+      "y": 0,
+      "w": 182,
+      "h": 22
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/hotbar_selection.png",
+      "x": 0,
+      "y": 22,
+      "w": 24,
+      "h": 24
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_left.png",
+      "x": 24,
+      "y": 22,
+      "w": 29,
+      "h": 24
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/hud/hotbar_offhand_right.png",
+      "x": 53,
+      "y": 22,
+      "w": 29,
+      "h": 24
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/widget/button_disabled.png",
+      "x": 0,
+      "y": 46,
+      "w": 200,
+      "h": 20
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/widget/button.png",
+      "x": 0,
+      "y": 66,
+      "w": 200,
+      "h": 20
+    },
+    {
+      "sprite": "assets/minecraft/textures/gui/sprites/widget/button_highlighted.png",
+      "x": 0,
+      "y": 86,
+      "w": 200,
+      "h": 20
+    }
+  ]
+}

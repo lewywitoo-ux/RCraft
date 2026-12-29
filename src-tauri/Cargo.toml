@@ -1,0 +1,20 @@
+[package]
+name = "rcraft"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+mc-core = { path = "../crates/mc-core" }
+mc-mixer = { path = "../crates/mc-mixer" }
+mc-converter = { path = "../crates/mc-converter" }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde.workspace = true
+serde_json.workspace = true
+image.workspace = true
+base64.workspace = true
+
