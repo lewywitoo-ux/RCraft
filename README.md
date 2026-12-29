@@ -1,7 +1,7 @@
 # RCraft
 
 <p align="center">
-  <img src="public/logo.png" alt="Logo RCraft" width="180">
+  <img src="public/logo.svg" alt="Logo RCraft" width="180">
 </p>
 
 <p align="center"><strong>Offline studio do tworzenia i edycji paczek zasobów Minecraft Java Edition.</strong></p>

@@ -6,6 +6,9 @@ dist/
 target/
 src-tauri/target/
 src-tauri/gen/
+public/logo.png
+src-tauri/icons/icon.png
+src-tauri/icons/icon.ico
 
 # OS & editor
 .DS_Store

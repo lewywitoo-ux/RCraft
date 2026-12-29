@@ -405,7 +405,7 @@ pub fn convert_pack(
         apply_glint_conversion(&mut out_files, source_format, target.pack_format);
 
     let desc = if summary.description.is_empty() {
-        format!("{} (Rcraft -> {})", summary.name, target.label)
+        format!("{} (RCraft -> {})", summary.name, target.label)
     } else {
         summary.description.clone()
     };

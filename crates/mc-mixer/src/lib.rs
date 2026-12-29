@@ -299,7 +299,7 @@ pub fn execute_mix(
         target.uses_min_max_format,
         target.minor_format,
         if profile.description.trim().is_empty() {
-            "Paczka złożona w Rcraft"
+            "Paczka złożona w RCraft"
         } else {
             &profile.description
         },

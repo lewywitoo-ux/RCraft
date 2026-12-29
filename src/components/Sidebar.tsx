@@ -45,7 +45,7 @@ export function Sidebar({
     <aside className="sidebar">
       <div className="brand">
         <div className="brand-mark" aria-hidden="true">
-          <img src="/logo.png" alt="RCraft" className="brand-logo" />
+          <img src="/logo.svg" alt="RCraft" className="brand-logo" />
         </div>
         <div>
           <div className="brand-title">RCraft</div>
