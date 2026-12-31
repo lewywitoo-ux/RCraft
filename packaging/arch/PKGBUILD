@@ -1,0 +1,28 @@
+# Maintainer: lewywitoo-ux <https://github.com/lewywitoo-ux/RCraft>
+pkgname=rcraft-bin
+pkgver=0.2.0
+pkgrel=1
+pkgdesc="Offline studio do tworzenia i edycji paczek zasobów Minecraft Java Edition"
+arch=('x86_64')
+url="https://github.com/lewywitoo-ux/RCraft"
+license=('Apache-2.0')
+depends=('gtk3' 'webkit2gtk-4.1' 'libsoup3')
+optdepends=('ffmpeg: konwersja formatów audio innych niż OGG w kreatorze płyt muzycznych')
+provides=('rcraft')
+conflicts=('rcraft')
+source=(
+  "rcraft"
+  "app.rcraft.desktop.desktop"
+  "app.rcraft.desktop.metainfo.xml"
+  "icon.png"
+  "LICENSE"
+)
+sha256sums=('SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP')
+
+package() {
+  install -Dm755 "${srcdir}/rcraft" "${pkgdir}/usr/bin/rcraft"
+  install -Dm644 "${srcdir}/app.rcraft.desktop.desktop" "${pkgdir}/usr/share/applications/app.rcraft.desktop.desktop"
+  install -Dm644 "${srcdir}/app.rcraft.desktop.metainfo.xml" "${pkgdir}/usr/share/metainfo/app.rcraft.desktop.metainfo.xml"
+  install -Dm644 "${srcdir}/icon.png" "${pkgdir}/usr/share/icons/hicolor/512x512/apps/app.rcraft.desktop.png"
+  install -Dm644 "${srcdir}/LICENSE" "${pkgdir}/usr/share/licenses/${pkgname}/LICENSE"
+}

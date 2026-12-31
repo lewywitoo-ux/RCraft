@@ -9,6 +9,7 @@ import {
   previewLowFire,
   previewParticles,
   previewTotem,
+  revealInExplorer,
 } from "../api";
 import type {
   CreatorExportResult,
@@ -229,14 +230,20 @@ export function OverlaysView({ versions, tauriMode, onToast }: CommonCreatorProp
               )}
 
               {result && (
-                <div className="result-banner">
-                  <CheckCircle2 size={18} color="var(--accent-emerald)" />
-                  <div>
-                    <div style={{ fontWeight: 700 }}>{result.summary}</div>
-                    <div style={{ fontSize: 12, color: "var(--text-secondary)", marginTop: 2 }}>
-                      Zapisano {result.totalFilesWritten} plików w <code>{result.outputPath}</code>
+                <div className="result-banner" style={{ justifyContent: "space-between", alignItems: "center", flexWrap: "wrap" }}>
+                  <div style={{ display: "flex", gap: 10, alignItems: "flex-start" }}>
+                    <CheckCircle2 size={18} color="var(--accent-ok)" />
+                    <div>
+                      <div style={{ fontWeight: 700 }}>{result.summary}</div>
+                      <div style={{ fontSize: 12, color: "var(--text-secondary)", marginTop: 2 }}>
+                        Zapisano {result.totalFilesWritten} plików w <code>{result.outputPath}</code>
+                      </div>
                     </div>
                   </div>
+                  <button className="btn btn-sm" onClick={() => revealInExplorer(result.outputPath)}>
+                    <FolderOpen size={13} />
+                    <span>Pokaż</span>
+                  </button>
                 </div>
               )}
             </div>
@@ -427,14 +434,20 @@ export function TotemView({ versions, tauriMode, onToast }: CommonCreatorProps) 
               </div>
 
               {result && (
-                <div className="result-banner" style={{ width: "100%" }}>
-                  <CheckCircle2 size={18} color="var(--accent-emerald)" />
-                  <div>
-                    <div style={{ fontWeight: 700 }}>Totem wyeksportowany</div>
-                    <div style={{ fontSize: 12, color: "var(--text-secondary)", marginTop: 2 }}>
-                      <code>{result.outputPath}</code>
+                <div className="result-banner" style={{ width: "100%", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap" }}>
+                  <div style={{ display: "flex", gap: 10, alignItems: "flex-start" }}>
+                    <CheckCircle2 size={18} color="var(--accent-ok)" />
+                    <div>
+                      <div style={{ fontWeight: 700 }}>Totem wyeksportowany</div>
+                      <div style={{ fontSize: 12, color: "var(--text-secondary)", marginTop: 2 }}>
+                        <code>{result.outputPath}</code>
+                      </div>
                     </div>
                   </div>
+                  <button className="btn btn-sm" onClick={() => revealInExplorer(result.outputPath)}>
+                    <FolderOpen size={13} />
+                    <span>Pokaż</span>
+                  </button>
                 </div>
               )}
             </div>

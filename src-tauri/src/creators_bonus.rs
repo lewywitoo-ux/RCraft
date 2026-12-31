@@ -262,11 +262,14 @@ fn build_armor_layer_1(opts: &ArmorOptions) -> RgbaImage {
     let main_c = parse_hex(&opts.primary_hex, Rgba([79, 209, 197, 255]));
     let trim_c = parse_hex(&opts.trim_hex, Rgba([235, 178, 107, 255]));
 
-    // Head: top, bottom, right, front, left, back (8×8).
+    // Head: top, bottom, right, front (with open visor so skin face/eyes stay visible), left, back (8×8).
     fill_shaded_rect(&mut img, 8, 0, 8, 8, main_c, trim_c);
     fill_shaded_rect(&mut img, 16, 0, 8, 8, main_c, trim_c);
     fill_shaded_rect(&mut img, 0, 8, 8, 8, main_c, trim_c);
-    fill_shaded_rect(&mut img, 8, 8, 8, 8, main_c, trim_c);
+    fill_shaded_rect(&mut img, 8, 8, 8, 3, main_c, trim_c); // brow + trim band
+    fill_shaded_rect(&mut img, 8, 11, 1, 5, main_c, trim_c); // left cheek guard
+    fill_shaded_rect(&mut img, 15, 11, 1, 5, main_c, trim_c); // right cheek guard
+    fill_shaded_rect(&mut img, 11, 10, 2, 2, trim_c, shade(trim_c, 0.8)); // nose bridge accent
     fill_shaded_rect(&mut img, 16, 8, 8, 8, main_c, trim_c);
     fill_shaded_rect(&mut img, 24, 8, 8, 8, main_c, trim_c);
 
@@ -504,28 +507,57 @@ pub fn export_loading_pack(
         opts.text_label.trim()
     };
 
-    // 1.20+ czyta mojangstudios.png. 1.13–1.19.4 używa mojang.png.
-    let mut logo_sheet = RgbaImage::new(512, 512);
-    let rendered = crate::font_bitmap::render_font_sample("bold_pvp", label, 4);
-    let clamped = if rendered.width() > 480 {
-        resize(&rendered, 480, (rendered.height() * 480 / rendered.width()).max(16), FilterType::Nearest)
+    // Minecraft 1.16+ (pack_format >= 5) uses mojangstudios.png split into two stacked 512x256 halves
+    // rendered side-by-side in-game (top half = left half of wordmark, bottom half = right half).
+    let uses_studios_logo = target.pack_format >= 5;
+    let mut logo_sheet = if uses_studios_logo {
+        RgbaImage::new(512, 512)
     } else {
-        rendered
+        RgbaImage::new(256, 256)
     };
-    let ox = ((512 - clamped.width()) / 2) as i64;
-    let oy = ((256 - clamped.height()) / 2) as i64;
-    overlay(&mut logo_sheet, &clamped, ox, oy);
-    // Tint all text pixels crisp white so Minecraft's overlay shader draws them cleanly
-    for px in logo_sheet.pixels_mut() {
+    let mut rendered = crate::font_bitmap::render_font_sample("bold_pvp", label, if uses_studios_logo { 6 } else { 3 });
+    for px in rendered.pixels_mut() {
         if px[3] > 20 {
             px[0] = 255;
             px[1] = 255;
             px[2] = 255;
         }
     }
+    if uses_studios_logo {
+        let max_total_w = 960u32;
+        let scaled = if rendered.width() > max_total_w {
+            let new_h = (rendered.height() * max_total_w / rendered.width()).max(16).min(180);
+            resize(&rendered, max_total_w, new_h, FilterType::Nearest)
+        } else if rendered.height() > 180 {
+            let new_w = (rendered.width() * 180 / rendered.height()).max(16);
+            resize(&rendered, new_w, 180, FilterType::Nearest)
+        } else {
+            rendered
+        };
+        let half_w = (scaled.width() + 1) / 2;
+        let left_half = image::imageops::crop_imm(&scaled, 0, 0, half_w.min(scaled.width()), scaled.height()).to_image();
+        let right_w = scaled.width().saturating_sub(half_w);
+        let top_y = ((256 - scaled.height()) / 2) as i64;
+        // Align left half flush to the right edge of the top slice, right half flush to the left edge of the bottom slice
+        overlay(&mut logo_sheet, &left_half, (512 - left_half.width()) as i64, top_y);
+        if right_w > 0 {
+            let right_half = image::imageops::crop_imm(&scaled, half_w, 0, right_w, scaled.height()).to_image();
+            overlay(&mut logo_sheet, &right_half, 0, 256 + top_y);
+        }
+    } else {
+        let clamped = if rendered.width() > 232 {
+            let new_h = (rendered.height() * 232 / rendered.width()).max(12);
+            resize(&rendered, 232, new_h, FilterType::Nearest)
+        } else {
+            rendered
+        };
+        let ox = ((256 - clamped.width()) / 2) as i64;
+        let oy = ((256 - clamped.height()) / 2) as i64;
+        overlay(&mut logo_sheet, &clamped, ox, oy);
+    }
     let logo_bytes = rgba_to_png_bytes(&logo_sheet)?;
 
-    let logo_path = if target.pack_format >= 15 {
+    let logo_path = if uses_studios_logo {
         "assets/minecraft/textures/gui/title/mojangstudios.png"
     } else {
         "assets/minecraft/textures/gui/title/mojang.png"
@@ -568,10 +600,10 @@ pub fn export_loading_pack(
         summary: format!(
             "Zapisano ekran ładowania ({} pl., {}) do {}",
             count,
-            if target.pack_format >= 15 {
-                "mojangstudios.png"
+            if target.pack_format >= 5 {
+                "mojangstudios.png (1.16+)"
             } else {
-                "mojang.png (przed 1.20)"
+                "mojang.png (przed 1.16)"
             },
             output_path.display()
         ),

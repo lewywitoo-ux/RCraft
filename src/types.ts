@@ -110,6 +110,7 @@ export interface ConversionReport {
 export type ActiveView =
   | "mixer"
   | "converter"
+  | "diagnostics"
   | "overlays"
   | "totem"
   | "particles"
@@ -281,6 +282,30 @@ export interface LoadingOptions {
   outlineHex: string;
   textLabel: string;
   includeOptifineColors: boolean;
+}
+
+export interface PackIssue {
+  severity: "error" | "warning" | "info";
+  code: string;
+  title: string;
+  detail: string;
+  path: string | null;
+}
+
+export interface PackDiagnostics {
+  packName: string;
+  packPath: string;
+  detectedVersion: string;
+  packFormat: number | null;
+  hasMcmeta: boolean;
+  hasIcon: boolean;
+  totalFiles: number;
+  junkFilesCount: number;
+  invalidJsonCount: number;
+  uppercaseAssetCount: number;
+  score: number;
+  issues: PackIssue[];
+  junkSamples: string[];
 }
 
 export interface CreatorModule {

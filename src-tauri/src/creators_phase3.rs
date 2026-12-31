@@ -758,8 +758,18 @@ pub struct DiscOptions {
     pub label_hex: String,
 }
 
+fn quiet_command(program: &str) -> Command {
+    let mut cmd = Command::new(program);
+    #[cfg(target_os = "windows")]
+    {
+        use std::os::windows::process::CommandExt;
+        cmd.creation_flags(0x0800_0000); // CREATE_NO_WINDOW
+    }
+    cmd
+}
+
 pub fn has_ffmpeg() -> bool {
-    Command::new("ffmpeg")
+    quiet_command("ffmpeg")
         .arg("-version")
         .output()
         .map(|o| o.status.success())
@@ -832,7 +842,7 @@ pub fn export_disc_pack(
             std::process::id(),
             nanos
         ));
-        let status = Command::new("ffmpeg")
+        let status = quiet_command("ffmpeg")
             .args([
                 "-y",
                 "-i",
@@ -963,7 +973,7 @@ pub fn export_font_pack(
         .collect();
 
     // `reference` + minecraft:include/* istnieją od 1.20 (pack format 15).
-    // Wcześniej taki plik jest odrzucany i psuje cały tekst w grze.
+    // Dla 1.13–1.19.4 dodajemy jawny provider `type: "space"`, żeby spacje nie zniknęły.
     let font_json = if target.pack_format >= 15 {
         serde_json::json!({
             "providers": [
@@ -987,6 +997,13 @@ pub fn export_font_pack(
     } else {
         serde_json::json!({
             "providers": [
+                {
+                    "type": "space",
+                    "advances": {
+                        " ": 4,
+                        "\u{200c}": 0
+                    }
+                },
                 {
                     "type": "bitmap",
                     "file": "minecraft:font/rcraft_bitmap.png",

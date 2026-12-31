@@ -245,14 +245,18 @@ pub fn is_ignored_pack_file(path: &str) -> bool {
     false
 }
 
-/// Detect a shared top-level wrapper folder inside a ZIP (e.g. `MyPack/pack.mcmeta`).
+/// Detect a shared top-level wrapper folder inside a ZIP (e.g. `MyPack/pack.mcmeta`),
+/// ignoring `__MACOSX/` and other junk metadata entries.
 fn detect_zip_prefix(names: &[String]) -> Option<String> {
-    if names.iter().any(|n| n.eq_ignore_ascii_case("pack.mcmeta")) {
+    let valid: Vec<&String> = names.iter().filter(|n| !is_ignored_pack_file(n)).collect();
+    if valid.iter().any(|n| n.eq_ignore_ascii_case("pack.mcmeta")) {
         return None;
     }
-    let candidate = names
+    // Prefer the shallowest valid `.../pack.mcmeta` so nested example packs don't hijack the root.
+    let candidate = valid
         .iter()
-        .find(|n| n.to_ascii_lowercase().ends_with("/pack.mcmeta"))?;
+        .filter(|n| n.to_ascii_lowercase().ends_with("/pack.mcmeta"))
+        .min_by_key(|n| n.matches('/').count())?;
     let idx = candidate.rfind('/')?;
     Some(candidate[..=idx].to_string())
 }
@@ -294,8 +298,13 @@ fn strip_mc_codes(input: &str) -> String {
     out.trim().to_string()
 }
 
+/// Strip a leading UTF-8 BOM (`EF BB BF`) produced by some Windows text editors.
+pub fn strip_utf8_bom(bytes: &[u8]) -> &[u8] {
+    bytes.strip_prefix(&[0xEF, 0xBB, 0xBF]).unwrap_or(bytes)
+}
+
 fn parse_mcmeta(bytes: &[u8]) -> (Option<u32>, String) {
-    let parsed: serde_json::Value = match serde_json::from_slice(bytes) {
+    let parsed: serde_json::Value = match serde_json::from_slice(strip_utf8_bom(bytes)) {
         Ok(v) => v,
         Err(_) => return (None, String::new()),
     };
@@ -859,4 +868,28 @@ pub fn scan_packs_in_dir(dir: &Path) -> Result<Vec<PackSummary>> {
     }
     results.sort_by(|a, b| a.name.to_lowercase().cmp(&b.name.to_lowercase()));
     Ok(results)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn detect_zip_prefix_ignores_macosx_and_picks_shallowest() {
+        let names = vec![
+            "__MACOSX/MyPack/pack.mcmeta".to_string(),
+            "MyPack/sub/example/pack.mcmeta".to_string(),
+            "MyPack/pack.mcmeta".to_string(),
+            "MyPack/assets/minecraft/textures/item/totem_of_undying.png".to_string(),
+        ];
+        assert_eq!(detect_zip_prefix(&names), Some("MyPack/".to_string()));
+    }
+
+    #[test]
+    fn parse_mcmeta_handles_utf8_bom() {
+        let bom_mcmeta = b"\xEF\xBB\xBF{\"pack\":{\"pack_format\":46,\"description\":\"\xc2\xa76RCraft BOM\"}}";
+        let (fmt, desc) = parse_mcmeta(bom_mcmeta);
+        assert_eq!(fmt, Some(46));
+        assert_eq!(desc, "RCraft BOM");
+    }
 }

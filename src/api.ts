@@ -22,6 +22,7 @@ import type {
   MixResult,
   OutlineOptions,
   OverlayOptions,
+  PackDiagnostics,
   PackSummary,
   PaintingOptions,
   PanoramaOptions,
@@ -576,4 +577,25 @@ export async function exportSkinPng(
   outputPath: string
 ): Promise<CreatorExportResult> {
   return invoke<CreatorExportResult>("export_skin_cmd", { pngBase64, outputPath });
+}
+
+export async function diagnosePack(path: string): Promise<PackDiagnostics> {
+  return invoke<PackDiagnostics>("diagnose_pack_cmd", { path });
+}
+
+export async function cleanRepack(
+  sourcePath: string,
+  outputPath: string,
+  exportFormat: ExportFormat
+): Promise<CreatorExportResult> {
+  return invoke<CreatorExportResult>("clean_repack_cmd", {
+    sourcePath,
+    outputPath,
+    exportFormat,
+  });
+}
+
+export async function revealInExplorer(path: string): Promise<void> {
+  if (!isTauri()) return;
+  return invoke<void>("reveal_in_explorer_cmd", { path });
 }

@@ -262,6 +262,31 @@ pub fn export_pvp_overlay(
             "assets/minecraft/models/item/shield_blocking.json".into(),
             shield_blocking,
         );
+        // Minecraft 1.21.4+ (format 46+) requires items/shield.json to switch between normal and blocking models.
+        if target.pack_format >= 46 {
+            let shield_item_def = serde_json::to_vec_pretty(&serde_json::json!({
+                "model": {
+                    "type": "minecraft:condition",
+                    "property": "minecraft:using_item",
+                    "on_false": {
+                        "type": "minecraft:special",
+                        "base": "minecraft:item/shield",
+                        "model": {
+                            "type": "minecraft:shield"
+                        }
+                    },
+                    "on_true": {
+                        "type": "minecraft:special",
+                        "base": "minecraft:item/shield_blocking",
+                        "model": {
+                            "type": "minecraft:shield"
+                        }
+                    }
+                }
+            }))
+            .unwrap_or_default();
+            files.insert("assets/minecraft/items/shield.json".into(), shield_item_def);
+        }
         parts.push("Niska Tarcza");
     }
 

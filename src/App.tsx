@@ -20,7 +20,9 @@ import {
   scanMinecraftPacks,
 } from "./api";
 import { ConverterView } from "./components/ConverterView";
+import { CommandPalette } from "./components/CommandPalette";
 import { CreatorsHubView } from "./components/CreatorsHubView";
+import { DiagnosticsView } from "./components/DiagnosticsView";
 import { ArmorView, LoadingView } from "./components/BonusCreatorsViews";
 import { OverlaysView, ParticlesView, TotemView } from "./components/CreatorsViews";
 import { GlintsView, GuiView, PaintingsView, PanoramaView } from "./components/ExtraCreatorsViews";
@@ -76,6 +78,18 @@ export function App() {
   const [busy, setBusy] = useState(false);
   const [toast, setToast] = useState<ToastState | null>(null);
   const [imgPreview, setImgPreview] = useState<{ title: string; dataUrl: string } | null>(null);
+  const [paletteOpen, setPaletteOpen] = useState(false);
+
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setPaletteOpen((open) => !open);
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, []);
 
   const showToast = (kind: "success" | "error", text: string) => {
     setToast({ kind, text });
@@ -312,6 +326,7 @@ export function App() {
         mcDir={mcDir}
         tauriMode={tauriMode}
         onScanMcDir={handleScanMc}
+        onOpenPalette={() => setPaletteOpen(true)}
       />
 
       <main className="workspace">
@@ -353,6 +368,14 @@ export function App() {
             onPickZip={() => handlePickConvPack("zip")}
             onPickFolder={() => handlePickConvPack("folder")}
             onRunConvert={handleRunConvert}
+          />
+        )}
+
+        {activeView === "diagnostics" && (
+          <DiagnosticsView
+            tauriMode={tauriMode}
+            onToast={showToast}
+            onOpenConverter={() => setActiveView("converter")}
           />
         )}
 
@@ -451,6 +474,12 @@ export function App() {
           </div>
         </div>
       )}
+
+      <CommandPalette
+        open={paletteOpen}
+        onClose={() => setPaletteOpen(false)}
+        onSelect={setActiveView}
+      />
 
       {toast && (
         <div className={`toast ${toast.kind}`} role="status">

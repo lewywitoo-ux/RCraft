@@ -1,14 +1,46 @@
 use std::collections::BTreeMap;
 use std::fs::{self, File};
 use std::io::Write;
-use std::path::Path;
+use std::path::{Component, Path, PathBuf};
 
 use serde::{Deserialize, Serialize};
 use zip::write::SimpleFileOptions;
 use zip::{CompressionMethod, ZipWriter};
 
-use crate::error::Result;
-use crate::pack::is_ignored_pack_file;
+use crate::error::{PackForgeError, Result};
+use crate::pack::{is_ignored_pack_file, normalize_rel_path};
+
+/// Sanitize a pack-relative path so neither ZIP entries nor folder exports can traverse
+/// outside the destination root (rejects `..`, absolute roots, and Windows drive prefixes).
+pub fn sanitize_export_rel_path(rel: &str) -> Option<PathBuf> {
+    let slash_norm = rel.replace('\\', "/");
+    if slash_norm.starts_with('/') {
+        return None;
+    }
+    let norm = normalize_rel_path(&slash_norm);
+    if norm.is_empty() || is_ignored_pack_file(&norm) {
+        return None;
+    }
+    let mut clean = PathBuf::new();
+    for comp in Path::new(&norm).components() {
+        match comp {
+            Component::Normal(part) => {
+                let s = part.to_string_lossy();
+                if s.is_empty() || s == "." || s == ".." {
+                    return None;
+                }
+                clean.push(part);
+            }
+            Component::CurDir => continue,
+            Component::ParentDir | Component::RootDir | Component::Prefix(_) => return None,
+        }
+    }
+    if clean.as_os_str().is_empty() {
+        None
+    } else {
+        Some(clean)
+    }
+}
 
 #[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "camelCase")]
@@ -44,10 +76,10 @@ fn write_zip(files: &BTreeMap<String, Vec<u8>>, output_path: &Path) -> Result<us
 
     let mut written = 0usize;
     for (rel, data) in files {
-        let name = rel.replace('\\', "/");
-        if is_ignored_pack_file(&name) {
+        let Some(clean_rel) = sanitize_export_rel_path(rel) else {
             continue;
-        }
+        };
+        let name = clean_rel.to_string_lossy().replace('\\', "/");
         let lower = name.to_ascii_lowercase();
         let already_compressed = lower.ends_with(".png")
             || lower.ends_with(".jpg")
@@ -69,15 +101,23 @@ fn write_zip(files: &BTreeMap<String, Vec<u8>>, output_path: &Path) -> Result<us
 
 fn write_dir(files: &BTreeMap<String, Vec<u8>>, output_path: &Path) -> Result<usize> {
     fs::create_dir_all(output_path)?;
+    let canon_root = fs::canonicalize(output_path).map_err(PackForgeError::Io)?;
     let mut written = 0usize;
     for (rel, data) in files {
-        let safe_rel = rel.replace('\\', "/");
-        if is_ignored_pack_file(&safe_rel) {
+        let Some(clean_rel) = sanitize_export_rel_path(rel) else {
             continue;
-        }
-        let full = output_path.join(safe_rel);
-        if let Some(parent) = full.parent() {
-            fs::create_dir_all(parent)?;
+        };
+        let full = output_path.join(&clean_rel);
+        let parent = full
+            .parent()
+            .ok_or_else(|| PackForgeError::InvalidInput("Nieprawidłowa ścieżka eksportu.".into()))?;
+        fs::create_dir_all(parent)?;
+        let canon_parent = fs::canonicalize(parent).map_err(PackForgeError::Io)?;
+        if !canon_parent.starts_with(&canon_root) {
+            return Err(PackForgeError::InvalidInput(format!(
+                "Odrzucono ścieżkę spoza folderu docelowego: {}",
+                rel
+            )));
         }
         fs::write(full, data)?;
         written += 1;

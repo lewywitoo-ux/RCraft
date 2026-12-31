@@ -116,7 +116,7 @@ export function HudView({ versions, tauriMode, onToast }: CommonCreatorProps) {
       <header className="topbar">
         <div className="topbar-title">
           <h1>Kreator HUD</h1>
-          <p>Celownik, serca i pasek XP pod 1.8–1.20.1 (atlas) i 1.20.2–26.1+ (sprite'y)</p>
+          <p>Celownik, serca i pasek XP jako osobne sprite'y dla Minecrafta 1.20.2–26.1+</p>
         </div>
         <div className="topbar-actions">
           <div className="segmented">

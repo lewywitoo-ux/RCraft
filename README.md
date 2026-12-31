@@ -67,5 +67,11 @@ RCraft jest udostępniany na warunkach [Apache License 2.0](LICENSE).
 
 ## Pobieranie
 
-Gotowe kompilacje RCraft będą publikowane w sekcji [Releases](../../releases).
+Gotowe kompilacje RCraft są publikowane w sekcji [Releases](../../releases) dla:
+
+- **Windows (x64)** — `.exe` (NSIS), `.msi`, portable `.zip`
+- **macOS (Apple Silicon & Intel)** — `.dmg` (`aarch64` / `x64`), `.app.tar.gz`
+- **Linux (Debian / Ubuntu / Fedora / uniwersalny)** — `.deb`, `.rpm`, `.AppImage`, portable `.tar.gz`
+- **Arch Linux** — `.pkg.tar.zst` oraz `packaging/arch/PKGBUILD`
+- **Flatpak** — `.flatpak` oraz manifest `packaging/flatpak/app.rcraft.desktop.yml`
 

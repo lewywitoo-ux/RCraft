@@ -13,6 +13,7 @@ import {
   Monitor,
   Paintbrush,
   Save,
+  Search,
   Shield,
   ShieldCheck,
   ShieldHalf,
@@ -31,6 +32,7 @@ interface SidebarProps {
   mcDir: string | null;
   tauriMode: boolean;
   onScanMcDir: () => void;
+  onOpenPalette: () => void;
 }
 
 export function Sidebar({
@@ -40,6 +42,7 @@ export function Sidebar({
   mcDir,
   tauriMode,
   onScanMcDir,
+  onOpenPalette,
 }: SidebarProps) {
   return (
     <aside className="sidebar">
@@ -53,13 +56,23 @@ export function Sidebar({
         </div>
       </div>
 
+      <button className="palette-trigger" onClick={onOpenPalette} title="Szybkie przełączanie (Ctrl+K)">
+        <span style={{ display: "flex", alignItems: "center", gap: 8 }}>
+          <Search size={14} />
+          <span>Szukaj narzędzia...</span>
+        </span>
+        <kbd>Ctrl+K</kbd>
+      </button>
+
       <nav className="nav-list" aria-label="Nawigacja główna">
+        <div className="nav-section-label first">Rdzeń</div>
+
         <button
           className={`nav-item ${activeView === "mixer" ? "active" : ""}`}
           onClick={() => onSelect("mixer")}
         >
           <span className="nav-item-left">
-            <Layers size={17} />
+            <Layers size={15} />
             <span>Mikser Paczek</span>
           </span>
           <span className="nav-badge">{loadedPackCount}</span>
@@ -70,20 +83,31 @@ export function Sidebar({
           onClick={() => onSelect("converter")}
         >
           <span className="nav-item-left">
-            <ArrowLeftRight size={17} />
+            <ArrowLeftRight size={15} />
             <span>Konwerter Wersji</span>
           </span>
           <span className="nav-badge">1.8+</span>
         </button>
 
-        <div className="nav-section-label">Kreatory</div>
+        <button
+          className={`nav-item ${activeView === "diagnostics" ? "active" : ""}`}
+          onClick={() => onSelect("diagnostics")}
+        >
+          <span className="nav-item-left">
+            <ShieldCheck size={15} />
+            <span>Diagnostyka Paczek</span>
+          </span>
+          <span className="nav-badge accent">NOWE</span>
+        </button>
+
+        <div className="nav-section-label">Kreatory 2D i PvP</div>
 
         <button
           className={`nav-item ${activeView === "overlays" ? "active" : ""}`}
           onClick={() => onSelect("overlays")}
         >
           <span className="nav-item-left">
-            <Shield size={17} />
+            <Shield size={15} />
             <span>Nakładki PvP</span>
           </span>
         </button>
@@ -93,7 +117,7 @@ export function Sidebar({
           onClick={() => onSelect("totem")}
         >
           <span className="nav-item-left">
-            <Sparkles size={17} />
+            <Sparkles size={15} />
             <span>Totem ze skina</span>
           </span>
         </button>
@@ -103,7 +127,7 @@ export function Sidebar({
           onClick={() => onSelect("particles")}
         >
           <span className="nav-item-left">
-            <WandSparkles size={17} />
+            <WandSparkles size={15} />
             <span>Krytyki / Particles</span>
           </span>
         </button>
@@ -113,7 +137,7 @@ export function Sidebar({
           onClick={() => onSelect("armor")}
         >
           <span className="nav-item-left">
-            <ShieldHalf size={17} />
+            <ShieldHalf size={15} />
             <span>Zbroje PvP</span>
           </span>
         </button>
@@ -123,7 +147,7 @@ export function Sidebar({
           onClick={() => onSelect("paintings")}
         >
           <span className="nav-item-left">
-            <ImageIcon size={17} />
+            <ImageIcon size={15} />
             <span>Obrazy</span>
           </span>
         </button>
@@ -133,7 +157,7 @@ export function Sidebar({
           onClick={() => onSelect("panorama")}
         >
           <span className="nav-item-left">
-            <Compass size={17} />
+            <Compass size={15} />
             <span>Tło menu (Panorama)</span>
           </span>
         </button>
@@ -143,17 +167,19 @@ export function Sidebar({
           onClick={() => onSelect("gui")}
         >
           <span className="nav-item-left">
-            <LayoutGrid size={17} />
+            <LayoutGrid size={15} />
             <span>GUI / Ekwipunek</span>
           </span>
         </button>
+
+        <div className="nav-section-label">Wygląd i Audio</div>
 
         <button
           className={`nav-item ${activeView === "glints" ? "active" : ""}`}
           onClick={() => onSelect("glints")}
         >
           <span className="nav-item-left">
-            <Sun size={17} />
+            <Sun size={15} />
             <span>Glinty (Połysk)</span>
           </span>
         </button>
@@ -163,7 +189,7 @@ export function Sidebar({
           onClick={() => onSelect("hud")}
         >
           <span className="nav-item-left">
-            <Heart size={17} />
+            <Heart size={15} />
             <span>HUD / Celownik</span>
           </span>
         </button>
@@ -173,7 +199,7 @@ export function Sidebar({
           onClick={() => onSelect("animations")}
         >
           <span className="nav-item-left">
-            <Film size={17} />
+            <Film size={15} />
             <span>Animacje GIF</span>
           </span>
         </button>
@@ -183,7 +209,7 @@ export function Sidebar({
           onClick={() => onSelect("sky")}
         >
           <span className="nav-item-left">
-            <Sun size={17} />
+            <Sun size={15} />
             <span>Niebo / Skybox</span>
           </span>
         </button>
@@ -193,7 +219,7 @@ export function Sidebar({
           onClick={() => onSelect("discs")}
         >
           <span className="nav-item-left">
-            <Disc3 size={17} />
+            <Disc3 size={15} />
             <span>Płyty muzyczne</span>
           </span>
         </button>
@@ -203,7 +229,7 @@ export function Sidebar({
           onClick={() => onSelect("fonts")}
         >
           <span className="nav-item-left">
-            <Type size={17} />
+            <Type size={15} />
             <span>Czcionki</span>
           </span>
         </button>
@@ -213,7 +239,7 @@ export function Sidebar({
           onClick={() => onSelect("loading")}
         >
           <span className="nav-item-left">
-            <Monitor size={17} />
+            <Monitor size={15} />
             <span>Ekran ładowania</span>
           </span>
         </button>
@@ -225,7 +251,7 @@ export function Sidebar({
           onClick={() => onSelect("outline")}
         >
           <span className="nav-item-left">
-            <Box size={17} />
+            <Box size={15} />
             <span>Obrys bloków</span>
           </span>
         </button>
@@ -235,7 +261,7 @@ export function Sidebar({
           onClick={() => onSelect("texturepack")}
         >
           <span className="nav-item-left">
-            <Paintbrush size={17} />
+            <Paintbrush size={15} />
             <span>Edytor Tekstur</span>
           </span>
         </button>
@@ -245,8 +271,8 @@ export function Sidebar({
           onClick={() => onSelect("skins")}
         >
           <span className="nav-item-left">
-            <User size={17} />
-            <span>Kreator Skinów</span>
+            <User size={15} />
+            <span>Kreator Skinów 3D</span>
           </span>
         </button>
 
@@ -257,7 +283,7 @@ export function Sidebar({
           onClick={() => onSelect("creators")}
         >
           <span className="nav-item-left">
-            <Grid2x2 size={17} />
+            <Grid2x2 size={15} />
             <span>Wszystkie kreatory</span>
           </span>
           <span className="nav-badge">19/19</span>
@@ -268,7 +294,7 @@ export function Sidebar({
           onClick={() => onSelect("profiles")}
         >
           <span className="nav-item-left">
-            <Save size={17} />
+            <Save size={15} />
             <span>Profile</span>
           </span>
         </button>

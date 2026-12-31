@@ -32,8 +32,9 @@ use creators_phase3::{
 };
 use mc_converter::{convert_pack, ConversionReport};
 use mc_core::{
-    detect_resourcepacks_dir, load_pack_summary, read_image_preview, read_image_previews,
-    scan_packs_in_dir, version_catalog, ExportFormat, McVersion, PackSummary, ResourceCategory,
+    clean_repack, detect_resourcepacks_dir, diagnose_pack, load_pack_summary, read_image_preview,
+    read_image_previews, scan_packs_in_dir, version_catalog, ExportFormat, McVersion,
+    PackDiagnostics, PackSummary, ResourceCategory,
 };
 use mc_mixer::{
     execute_mix, load_profile, preview_mix, save_profile, MixPreview, MixProfile, MixResult,
@@ -555,6 +556,86 @@ async fn export_custom_texture_cmd(
 }
 
 #[tauri::command]
+async fn diagnose_pack_cmd(path: String) -> Result<PackDiagnostics, String> {
+    run_blocking(move || diagnose_pack(&PathBuf::from(path)).map_err(|e| e.to_string())).await
+}
+
+#[tauri::command]
+async fn clean_repack_cmd(
+    source_path: String,
+    output_path: String,
+    export_format: ExportFormat,
+) -> Result<CreatorExportResult, String> {
+    run_blocking(move || {
+        let (written, fixed_boms) = clean_repack(
+            &PathBuf::from(&source_path),
+            &PathBuf::from(&output_path),
+            export_format,
+        )
+        .map_err(|e| e.to_string())?;
+        let summary = if fixed_boms > 0 {
+            format!(
+                "Wyczyszczono paczkę ({} pl., usunięto {}× UTF-8 BOM) i zapisano do {}",
+                written, fixed_boms, output_path
+            )
+        } else {
+            format!(
+                "Wyczyszczono paczkę ({} pl., bez śmieci systemowych i znaczników) i zapisano do {}",
+                written, output_path
+            )
+        };
+        Ok(CreatorExportResult {
+            output_path,
+            total_files_written: written,
+            summary,
+        })
+    })
+    .await
+}
+
+#[tauri::command]
+fn reveal_in_explorer_cmd(path: String) -> Result<(), String> {
+    let p = PathBuf::from(&path);
+    #[cfg(target_os = "windows")]
+    {
+        if p.is_file() {
+            std::process::Command::new("explorer")
+                .args(["/select,", &p.to_string_lossy()])
+                .spawn()
+                .map_err(|e| e.to_string())?;
+        } else if p.exists() {
+            std::process::Command::new("explorer")
+                .arg(&p)
+                .spawn()
+                .map_err(|e| e.to_string())?;
+        } else if let Some(parent) = p.parent() {
+            std::process::Command::new("explorer")
+                .arg(parent)
+                .spawn()
+                .map_err(|e| e.to_string())?;
+        }
+        return Ok(());
+    }
+    #[cfg(target_os = "macos")]
+    {
+        std::process::Command::new("open")
+            .args(["-R", &p.to_string_lossy()])
+            .spawn()
+            .map_err(|e| e.to_string())?;
+        return Ok(());
+    }
+    #[cfg(target_os = "linux")]
+    {
+        let target = p.parent().unwrap_or(&p);
+        std::process::Command::new("xdg-open")
+            .arg(target)
+            .spawn()
+            .map_err(|e| e.to_string())?;
+        return Ok(());
+    }
+}
+
+#[tauri::command]
 async fn export_skin_cmd(
     png_base64: String,
     output_path: String,
@@ -610,6 +691,9 @@ fn main() {
             export_armor_cmd,
             preview_loading_cmd,
             export_loading_cmd,
+            diagnose_pack_cmd,
+            clean_repack_cmd,
+            reveal_in_explorer_cmd,
         ])
         .run(tauri::generate_context!())
         .expect("error while running RCraft");

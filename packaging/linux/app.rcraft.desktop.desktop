@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=RCraft
+Comment=Offline studio do tworzenia i edycji paczek zasobów Minecraft Java Edition
+Exec=rcraft
+Icon=app.rcraft.desktop
+Terminal=false
+Type=Application
+Categories=Game;Utility;Graphics;
+Keywords=minecraft;resourcepack;texturepack;pvp;rcraft;
+StartupWMClass=rcraft

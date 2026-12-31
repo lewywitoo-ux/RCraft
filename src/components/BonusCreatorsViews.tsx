@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-import { CheckCircle2, Download, Monitor, Shield } from "lucide-react";
+import { CheckCircle2, Download, FolderOpen, Monitor, Shield } from "lucide-react";
 import {
   exportArmor,
   exportLoading,
   pickSaveOutput,
   previewArmor,
   previewLoading,
+  revealInExplorer,
 } from "../api";
 import type {
   ArmorOptions,
@@ -225,9 +226,15 @@ export function ArmorView({ versions, tauriMode, onToast }: CommonCreatorProps) 
               </div>
 
               {result && (
-                <div className="notice-item ok" style={{ display: "flex", gap: 8, alignItems: "center" }}>
-                  <CheckCircle2 size={15} />
-                  <span>{result.summary}</span>
+                <div className="notice-item ok" style={{ display: "flex", gap: 8, alignItems: "center", justifyContent: "space-between", flexWrap: "wrap" }}>
+                  <span style={{ display: "flex", gap: 8, alignItems: "center" }}>
+                    <CheckCircle2 size={15} />
+                    <span>{result.summary}</span>
+                  </span>
+                  <button className="btn btn-sm" onClick={() => revealInExplorer(result.outputPath)}>
+                    <FolderOpen size={13} />
+                    <span>Pokaż</span>
+                  </button>
                 </div>
               )}
             </div>
@@ -411,13 +418,19 @@ export function LoadingView({ versions, tauriMode, onToast }: CommonCreatorProps
               )}
 
               <div className="notice-item ok">
-                Od 1.20 napis trafia do <code>mojangstudios.png</code>. Na 1.13–1.19.4 jest to <code>mojang.png</code>. Kolory tła i paska idą przez <code>optifine/color.properties</code> (OptiFine / Polytone).
+                Od 1.16+ napis trafia do <code>mojangstudios.png</code> (podzielony automatycznie na dwie połówki dla poprawnego wyśrodkowania). Dla starszych wersji zapisywany jest jako <code>mojang.png</code>. Kolory tła i paska idą przez <code>optifine/color.properties</code>.
               </div>
 
               {result && (
-                <div className="notice-item ok" style={{ display: "flex", gap: 8, alignItems: "center" }}>
-                  <CheckCircle2 size={15} />
-                  <span>{result.summary}</span>
+                <div className="notice-item ok" style={{ display: "flex", gap: 8, alignItems: "center", justifyContent: "space-between", flexWrap: "wrap" }}>
+                  <span style={{ display: "flex", gap: 8, alignItems: "center" }}>
+                    <CheckCircle2 size={15} />
+                    <span>{result.summary}</span>
+                  </span>
+                  <button className="btn btn-sm" onClick={() => revealInExplorer(result.outputPath)}>
+                    <FolderOpen size={13} />
+                    <span>Pokaż</span>
+                  </button>
                 </div>
               )}
             </div>

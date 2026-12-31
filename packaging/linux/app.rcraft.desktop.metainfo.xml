@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>app.rcraft.desktop</id>
+  <name>RCraft</name>
+  <summary>Offline studio do tworzenia i edycji paczek zasobów Minecraft</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>Apache-2.0</project_license>
+  <developer id="io.github.lewywitoo-ux">
+    <name>lewywitoo-ux</name>
+  </developer>
+  <description>
+    <p>
+      RCraft łączy mikser paczek, konwerter wersji (1.8–26.1), diagnostykę paczek oraz
+      komplet kreatorów PvP i graficznych w jednej aplikacji desktopowej offline.
+    </p>
+  </description>
+  <launchable type="desktop-id">app.rcraft.desktop.desktop</launchable>
+  <url type="homepage">https://github.com/lewywitoo-ux/RCraft</url>
+  <url type="bugtracker">https://github.com/lewywitoo-ux/RCraft/issues</url>
+  <content_rating type="oars-1.1" />
+  <categories>
+    <category>Game</category>
+    <category>Utility</category>
+    <category>Graphics</category>
+  </categories>
+  <releases>
+    <release version="0.2.0" date="2026-12-31">
+      <description>
+        <p>Diagnostyka paczek, paleta poleceń Ctrl+K, podgląd 3D skinów, nowy matowy interfejs, poprawione przewijanie paska bocznego oraz pakiety dla Windows, macOS, Linux, Arch i Flatpak.</p>
+      </description>
+    </release>
+  </releases>
+</component>

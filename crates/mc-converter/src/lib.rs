@@ -180,7 +180,10 @@ pub fn rewrite_pack_mcmeta(
     fallback_desc: &str,
 ) -> Result<Vec<u8>> {
     let mut json: serde_json::Value = existing
-        .and_then(|b| serde_json::from_slice(b).ok())
+        .and_then(|b| {
+            let clean = b.strip_prefix(&[0xEF, 0xBB, 0xBF]).unwrap_or(b);
+            serde_json::from_slice(clean).ok()
+        })
         .unwrap_or_else(|| {
             serde_json::json!({
                 "pack": {
