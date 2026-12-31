@@ -292,9 +292,9 @@ jobs:
           cp LICENSE flatpak-build/LICENSE
           chmod +x flatpak-build/rcraft
           cd flatpak-build
-          flatpak-builder --user --force-clean --repo=repo build-dir app.rcraft.desktop.yml
+          flatpak-builder --user --force-clean --disable-rofiles-fuse --disable-sandbox --repo=repo build-dir app.rcraft.desktop.yml
           mkdir -p ../out
-          flatpak build-bundle repo "../out/RCraft-${{ env.APP_VERSION }}-x86_64.flatpak" app.rcraft.desktop
+          flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo repo "../out/RCraft-${{ env.APP_VERSION }}-x86_64.flatpak" app.rcraft.desktop
 
       - uses: actions/upload-artifact@v4
         with:
