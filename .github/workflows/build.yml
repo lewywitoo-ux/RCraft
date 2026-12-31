@@ -245,12 +245,12 @@ jobs:
 
       - name: Build Arch package in container
         run: |
-          docker run --rm -v "$PWD/pkgbuild:/work" archlinux:latest bash -euxo pipefail -c '
-            pacman -Sy --noconfirm --needed base-devel sudo
+          set -euxo pipefail
+          docker run --pull=always --rm -v "$PWD/pkgbuild:/work" archlinux:base-devel bash -euo pipefail -c '
+            pacman -Syu --noconfirm
             useradd -m builder
-            echo "builder ALL=(ALL) NOPASSWD: [redacted] > /etc/sudoers.d/builder
             chown -R builder:builder /work
-            su - builder -c "cd /work && makepkg -f --noconfirm --nodeps"
+            runuser -u builder -- bash -lc "cd /work && makepkg -f --noconfirm --nodeps"
           '
           mkdir -p out
           cp pkgbuild/*.pkg.tar.zst out/
