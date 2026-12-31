@@ -14,7 +14,9 @@ use crate::pack::{is_ignored_pack_file, normalize_rel_path};
 /// outside the destination root (rejects `..`, absolute roots, and Windows drive prefixes).
 pub fn sanitize_export_rel_path(rel: &str) -> Option<PathBuf> {
     let slash_norm = rel.replace('\\', "/");
-    if slash_norm.starts_with('/') {
+    let bytes = slash_norm.as_bytes();
+    let has_windows_drive_prefix = bytes.len() >= 2 && bytes[0].is_ascii_alphabetic() && bytes[1] == b':';
+    if slash_norm.starts_with('/') || has_windows_drive_prefix {
         return None;
     }
     let norm = normalize_rel_path(&slash_norm);
