@@ -264,9 +264,16 @@ jobs:
   build-flatpak:
     name: Flatpak (.flatpak bundle)
     runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:gnome-48
+      options: --privileged
     needs: [build-linux]
     steps:
       - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
 
       - uses: actions/download-artifact@v4
         with:
@@ -275,13 +282,6 @@ jobs:
 
       - name: Restore icon
         run: node scripts/restore-assets.mjs
-
-      - name: Install Flatpak & GNOME 47 runtime
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends flatpak flatpak-builder elfutils
-          flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo
-          flatpak install --user -y flathub org.gnome.Platform//47 org.gnome.Sdk//47
 
       - name: Prepare Flatpak inputs
         run: |
@@ -293,22 +293,13 @@ jobs:
           cp LICENSE flatpak-build/LICENSE
           chmod +x flatpak-build/rcraft
 
-      - name: Build Flatpak repository
-        run: |
-          set -euxo pipefail
-          cd flatpak-build
-          flatpak-builder --verbose --user --force-clean --disable-rofiles-fuse --disable-sandbox --repo=repo build-dir app.rcraft.desktop.yml
-
-      - name: Create Flatpak bundle
-        run: |
-          set -euxo pipefail
-          mkdir -p out
-          flatpak build-bundle --runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo flatpak-build/repo "out/RCraft-${{ env.APP_VERSION }}-x86_64.flatpak" app.rcraft.desktop
-
-      - uses: actions/upload-artifact@v4
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
         with:
-          name: flatpak-dist
-          path: out/*
+          manifest-path: flatpak-build/app.rcraft.desktop.yml
+          bundle: RCraft-${{ env.APP_VERSION }}-x86_64.flatpak
+          repository-url: https://dl.flathub.org/repo/flathub.flatpakrepo
+          artifact-name: flatpak-dist
+          verbose: true
 
   release:
     name: Publish GitHub Release
